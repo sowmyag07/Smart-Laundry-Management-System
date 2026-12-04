@@ -1,25 +1,38 @@
+
 # 🧺 Smart Laundry Management System
 
-An AI-powered laundry booking assistant built using Python, Telegram Bot API, Groq AI and SQLite.
+An AI-powered Telegram chatbot that helps customers interact with a laundry service, ask questions, and submit laundry booking requests.
 
-## 📌 Project Overview
+## 🚀 Project Overview
 
-The Smart Laundry Management System is designed to simplify laundry service interactions through an AI-powered Telegram chatbot.
+The Smart Laundry Management System is developed using Python, Telegram Bot API, Groq AI, and SQLite.
 
-Customers can communicate with the bot, explore laundry services, submit booking requests and retrieve their previous bookings.
+Customers can communicate with the bot through Telegram to get assistance and create laundry booking requests.
 
 ## ✨ Features
 
 - AI-powered customer support using Groq AI.
-- Telegram chatbot interface.
-- Pickup & Delivery booking.
-- Store Drop-off booking.
-- Multiple laundry service selection.
-- Customer information collection.
-- Automatic unique Booking ID generation.
+- Separate conversation memory for each Telegram user.
+- Laundry booking through Telegram.
+- Pickup & Delivery and Store Drop-off options.
+- Multiple laundry service selections.
+- Customer details and weight collection.
+- Automatic booking ID generation.
 - Permanent booking storage using SQLite.
-- Customer-specific booking history.
-- Conversation memory for individual users.
+- View previous bookings using `/mybookings`.
+- Reset AI conversation using `/reset`.
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[Customer] <--> B[Telegram Bot]
+    B <--> C[Python Application - bot.py]
+    C <--> D[Groq AI]
+    C <--> E[SQLite Database]
+    D --> F[AI Customer Support]
+    E --> G[Booking Storage and Retrieval]
+```
 
 ## 🛠️ Technologies Used
 
@@ -27,8 +40,8 @@ Customers can communicate with the bot, explore laundry services, submit booking
 - Telegram Bot API
 - Groq AI
 - SQLite
-- python-telegram-bot
-- python-dotenv
+- Python Telegram Bot Library
+- Python Dotenv
 
 ## 📂 Project Structure
 
@@ -36,22 +49,22 @@ Customers can communicate with the bot, explore laundry services, submit booking
 Smart-Laundry-Management-System/
 │
 ├── bot.py
-├── requirements.txt
 ├── README.md
+├── requirements.txt
 ├── .gitignore
 ├── .env
 ├── laundry.db
 └── venv/
 ```
 
-Note: `.env`, `laundry.db` and `venv/` are excluded from GitHub for security and privacy.
+**Note:** `.env`, `laundry.db`, and `venv/` are local files and are excluded from GitHub using `.gitignore`.
 
 ## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sowmyag07/Smart-Laundry-Management-System.git
 ```
 
 ### 2. Open the project folder
@@ -66,7 +79,9 @@ cd Smart-Laundry-Management-System
 py -m venv venv
 ```
 
-### 4. Activate the virtual environment (Windows)
+### 4. Activate the virtual environment
+
+Windows PowerShell:
 
 ```powershell
 .\venv\Scripts\Activate.ps1
@@ -87,9 +102,9 @@ BOT_TOKEN=your_telegram_bot_token
 GROQ_API_KEY=your_groq_api_key
 ```
 
-Replace the placeholders with your own credentials. Never upload this file to GitHub.
+Replace the placeholder values with your own credentials. Never publish this file.
 
-### 7. Run the application
+### 7. Run the bot
 
 ```bash
 py bot.py
@@ -99,20 +114,22 @@ py bot.py
 
 | Command | Description |
 |---|---|
-| `/start` | Start the chatbot |
+| `/start` | Start the laundry bot |
 | `/book` | Create a laundry booking |
 | `/mybookings` | View previous bookings |
-| `/reset` | Reset conversation memory |
+| `/reset` | Reset AI conversation history |
 
-## 🚀 Future Enhancements
+## 💡 Future Enhancements
 
-- Admin dashboard.
+- Admin dashboard for managing bookings.
+- Booking status updates.
 - Laundry order tracking.
-- Booking cancellation.
-- Automated price calculation.
-- Payment integration.
-- Improved booking management.
+- Online payment integration.
+- Automated pickup and delivery scheduling.
+- Advanced AI-powered customer assistance.
 
 ## 👩‍💻 Project Status
 
-Working prototype with AI customer support, booking workflows and SQLite-based booking history.
+**Working Prototype**
+
+The current prototype supports AI-based customer interactions, laundry booking requests, and persistent booking history using SQLite.

@@ -34,6 +34,16 @@ flowchart TD
     E --> G[Booking Storage and Retrieval]
 ```
 
+## 📸 Project Screenshots
+
+### 1. Telegram Bot – Welcome and Booking
+
+![Bot Welcome](screenshots/bot-start.png)
+
+### 2. Successful Laundry Booking
+
+![Booking Confirmation](screenshots/booking-confirmation.png)
+
 ## 🛠️ Technologies Used
 
 - Python
@@ -48,13 +58,14 @@ flowchart TD
 ```text
 Smart-Laundry-Management-System/
 │
+├── screenshots/
+│   ├── bot-start.png
+│   └── booking-confirmation.png
+│
 ├── bot.py
 ├── README.md
 ├── requirements.txt
-├── .gitignore
-├── .env
-├── laundry.db
-└── venv/
+└── .gitignore
 ```
 
 **Note:** `.env`, `laundry.db`, and `venv/` are local files and are excluded from GitHub using `.gitignore`.
